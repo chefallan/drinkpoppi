@@ -1,0 +1,940 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://drinkpoppi.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://drinkpoppi.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://drinkpoppi.com/collections/drinks.atom"/>
+  <title>poppi</title>
+  <updated>2026-01-14T08:18:24-06:00</updated>
+  <author>
+    <name>poppi</name>
+  </author>
+  <entry>
+    <id>https://drinkpoppi.com/products/9993423913250</id>
+    <published>2026-01-14T08:18:24-06:00</published>
+    <updated>2026-01-14T08:18:24-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://drinkpoppi.com/products/major-mix"/>
+    <title>Major Mix</title>
+    <s:type>variety pack</s:type>
+    <s:vendor>poppi</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/2239/9731/files/large-0131_2025_VP_Images_MajorMix.png?v=1768260254"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>poppi<br>
+        <strong>Type: </strong>variety pack<br>
+        <strong>Price: </strong>
+            29.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-pm-slice="1 1 []"><meta charset="utf-8"><span>This variety pack is officially legends only. With a mix of some of our most major flavors, get ready to bow in the presence of greatness.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>amzn</s:tag>
+    <s:variant>
+      <id>https://drinkpoppi.com/products/9993423913250</id>
+      <title>12 Pack</title>
+      <s:price currency="USD">29.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://drinkpoppi.com/products/9977156993314</id>
+    <published>2026-01-05T09:00:07-06:00</published>
+    <updated>2026-01-05T09:00:07-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://drinkpoppi.com/products/shirley-temple"/>
+    <title>Shirley Temple</title>
+    <s:type>single flavor</s:type>
+    <s:vendor>Zero Poppi</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/2239/9731/files/image_26.png?v=1766440875"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Zero Poppi<br>
+        <strong>Type: </strong>single flavor<br>
+        <strong>Price: </strong>
+            19.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><meta charset="utf-8"><span>You’ve always had good taste, which is why your fave childhood drink was a Shirley Temple. Now you’ve had a glow up… and so has this iconic flavor.Juicy and refreshing with 5g sugar, ingredients you can love and prebiotics, you don’t even need a cherry on top (but you should def still add one).</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>amzn</s:tag>
+    <s:variant>
+      <id>https://drinkpoppi.com/products/9977156993314</id>
+      <title>12 Pack</title>
+      <s:price currency="USD">19.95</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://drinkpoppi.com/products/9861786534178</id>
+    <published>2025-10-01T09:50:28-05:00</published>
+    <updated>2025-10-01T09:50:28-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://drinkpoppi.com/products/amaya-island-colada"/>
+    <title>Amaya Island Colada</title>
+    <s:type>single flavor</s:type>
+    <s:vendor>Zero Poppi</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/2239/9731/files/Large_Amaya_Island_Colada.png?v=1759247930"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Zero Poppi<br>
+        <strong>Type: </strong>single flavor<br>
+        <strong>Price: </strong>
+            24.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><meta charset="utf-8"><span>I never said I was perfect, I never said I didn't have any flaws, but this flavor? 100% flawless and 100% standing on business ten toes down! With 5g sugar, ingredients you can love and prebiotics, you're about the find the love of your life with my limited-edition Island Colada❤️.</span><br></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>amzn</s:tag>
+    <s:variant>
+      <id>https://drinkpoppi.com/products/9861786534178</id>
+      <title>12 Pack</title>
+      <s:price currency="USD">24.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://drinkpoppi.com/products/9600224952610</id>
+    <published>2025-09-16T10:28:00-05:00</published>
+    <updated>2025-09-16T10:28:00-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://drinkpoppi.com/products/cream-soda"/>
+    <title>Cream Soda</title>
+    <s:type>single flavor</s:type>
+    <s:vendor>Zero Poppi</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/2239/9731/files/CreamSoda_withCondensation.png?v=1736127725"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Zero Poppi<br>
+        <strong>Type: </strong>single flavor<br>
+        <strong>Price: </strong>
+            29.88
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span lang="EN-US" class="TextRun SCXP88662356 BCX0" data-contrast="none" data-usefontface="true" data-scheme-color="@8C006E,,"><span class="NormalTextRun SCXP88662356 BCX0"></span></span>Need us to pinch you? ‘Cause you’re definitely not dreaming… This Cream Soda has the velvety, lush vanilla taste you crave, but without the usual soda shop sugar.<br></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>amzn</s:tag>
+    <s:variant>
+      <id>https://drinkpoppi.com/products/9600224952610</id>
+      <title>12 Pack</title>
+      <s:price currency="USD">29.88</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://drinkpoppi.com/products/9748806304034</id>
+    <published>2025-06-03T09:26:04-05:00</published>
+    <updated>2025-06-03T09:26:04-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://drinkpoppi.com/products/rootbeer"/>
+    <title>Root Beer</title>
+    <s:type>single flavor</s:type>
+    <s:vendor>Zero Poppi</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/2239/9731/files/RootBeerFront_Condensation.png?v=1748893543"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Zero Poppi<br>
+        <strong>Type: </strong>single flavor<br>
+        <strong>Price: </strong>
+            19.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Here’s the scoop: You’re defff gonna want to pick up some vanilla ice cream to go with this iconic flavor.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>amzn</s:tag>
+    <s:variant>
+      <id>https://drinkpoppi.com/products/9748806304034</id>
+      <title>12 Pack</title>
+      <s:price currency="USD">19.95</s:price>
+      <s:sku>B08T6LZWKW</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://drinkpoppi.com/products/9669406392610</id>
+    <published>2025-05-12T12:09:36-05:00</published>
+    <updated>2025-05-12T12:09:36-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://drinkpoppi.com/products/soda-staples"/>
+    <title>Soda Staples</title>
+    <s:type>variety pack</s:type>
+    <s:vendor>poppi</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/2239/9731/files/VPRENDERS_SODASTAPLES2.png?v=1741716797"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>poppi<br>
+        <strong>Type: </strong>variety pack<br>
+        <strong>Price: </strong>
+            28.98
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><meta charset="utf-8"><meta charset="utf-8"><span>Soda lovers, this one’s for you! With some of our most iconic flavors in one pack, your cravings simply don’t stand a chance.</span><br></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>amzn</s:tag>
+    <s:variant>
+      <id>https://drinkpoppi.com/products/9669406392610</id>
+      <title>12 Pack</title>
+      <s:price currency="USD">28.98</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://drinkpoppi.com/products/9669387944226</id>
+    <published>2025-04-07T07:38:17-05:00</published>
+    <updated>2025-04-07T07:38:17-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://drinkpoppi.com/products/alpine-blast"/>
+    <title>Alpine Blast</title>
+    <s:type>single flavor</s:type>
+    <s:vendor>Zero Poppi</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/2239/9731/files/AlpineBlastFront_Condensation.png?v=1741715206"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Zero Poppi<br>
+        <strong>Type: </strong>single flavor<br>
+        <strong>Price: </strong>
+            29.88
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>They say lightning doesn’t strike twice, but maybe that’s just ’cause they haven’t tasted this energizing burst of citrus flavor yet.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>amzn</s:tag>
+    <s:variant>
+      <id>https://drinkpoppi.com/products/9669387944226</id>
+      <title>12 Pack</title>
+      <s:price currency="USD">29.88</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://drinkpoppi.com/products/9373672145186</id>
+    <published>2024-09-03T08:42:49-05:00</published>
+    <updated>2024-09-03T08:42:49-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://drinkpoppi.com/products/cherry-cola"/>
+    <title>Cherry Cola</title>
+    <s:type>single flavor</s:type>
+    <s:vendor>Zero Poppi</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/2239/9731/files/CherryColaFront_Condensation.png?v=1740697041"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Zero Poppi<br>
+        <strong>Type: </strong>single flavor<br>
+        <strong>Price: </strong>
+            29.88
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><meta charset="utf-8"><span lang="EN-US" class="TextRun SCXP88662356 BCX0" data-contrast="none" data-usefontface="true" data-scheme-color="@8C006E,," xml:lang="EN-US"><span class="NormalTextRun SCXP88662356 BCX0">When two </span></span><span lang="EN-US" class="TextRun SpellingErrorZoomed SCXP88662356 BCX0" data-contrast="none" data-usefontface="true" data-scheme-color="@8C006E,," xml:lang="EN-US"><span class="SCXP88662356 BCX0">faves</span></span><span lang="EN-US" class="TextRun SCXP88662356 BCX0" data-contrast="none" data-usefontface="true" data-scheme-color="@8C006E,," xml:lang="EN-US"><span class="NormalTextRun SCXP88662356 BCX0"> maximize their joint slay, </span></span><span lang="EN-US" class="TextRun SCXP88662356 BCX0" data-contrast="none" data-usefontface="true" data-scheme-color="@8C006E,," xml:lang="EN-US"><span class="NormalTextRun SCXP88662356 BCX0">everybody wins. Ripe cherry collabs with </span></span><span lang="EN-US" class="TextRun SCXP88662356 BCX0" data-contrast="none" data-usefontface="true" data-scheme-color="@8C006E,," xml:lang="EN-US"><span class="NormalTextRun SCXP88662356 BCX0">crisp, refreshing cola for this juicy twist on a </span></span><span lang="EN-US" class="TextRun SCXP88662356 BCX0" data-contrast="none" data-usefontface="true" data-scheme-color="@8C006E,," xml:lang="EN-US"><span class="NormalTextRun SCXP88662356 BCX0">classic.</span></span><span class="EOP SCXP88662356 BCX0">​</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>amzn</s:tag>
+    <s:variant>
+      <id>https://drinkpoppi.com/products/9373672145186</id>
+      <title>12 Pack</title>
+      <s:price currency="USD">29.88</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://drinkpoppi.com/products/9362901467426</id>
+    <published>2024-09-03T08:38:34-05:00</published>
+    <updated>2024-09-03T08:38:34-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://drinkpoppi.com/products/wild-berry-12oz"/>
+    <title>Wild Berry</title>
+    <s:type>single flavor</s:type>
+    <s:vendor>poppi</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/2239/9731/files/WildBerryFront_Condensation.png?v=1740696952"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>poppi<br>
+        <strong>Type: </strong>single flavor<br>
+        <strong>Price: </strong>
+            35.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><meta charset="utf-8"><meta charset="utf-8"><span data-mce-fragment="1">Have you heard? These berries are drama. Raspberry’s into blueberry, blueberry’s into strawberry, and we’re into all three of them together. Oop!</span><br></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>#fruity</s:tag>
+    <s:tag>amzn</s:tag>
+    <s:variant>
+      <id>https://drinkpoppi.com/products/9362901467426</id>
+      <title>12 Pack</title>
+      <s:price currency="USD">35.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://drinkpoppi.com/products/9362919293218</id>
+    <published>2024-09-03T08:38:21-05:00</published>
+    <updated>2024-09-03T08:38:21-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://drinkpoppi.com/products/crowd-pleasers"/>
+    <title>Crowd Pleasers</title>
+    <s:type>variety pack</s:type>
+    <s:vendor>poppi</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/2239/9731/files/VP_RENDERS_CROWD_PLEASERS_1.png?v=1740775621"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>poppi<br>
+        <strong>Type: </strong>variety pack<br>
+        <strong>Price: </strong>
+            29.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><meta charset="utf-8"><span>The crowd has voted, and this combo of flavors has been proven to be pleasing. With a little something for everyone, there’s no way to go wrong.</span></p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>amzn</s:tag>
+    <s:variant>
+      <id>https://drinkpoppi.com/products/9362919293218</id>
+      <title>12 Pack</title>
+      <s:price currency="USD">29.99</s:price>
+      <s:sku>B09B8CCPCZ</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://drinkpoppi.com/products/9089545011490</id>
+    <published>2024-05-28T08:41:39-05:00</published>
+    <updated>2024-05-28T08:41:39-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://drinkpoppi.com/products/orange-cream"/>
+    <title>Orange Cream</title>
+    <s:type>single flavor</s:type>
+    <s:vendor>Zero Poppi</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/2239/9731/files/OrangeCreamFront_Condensation.png?v=1740696717"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Zero Poppi<br>
+        <strong>Type: </strong>single flavor<br>
+        <strong>Price: </strong>
+            23.97
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span lang="EN-US" class="TextRun SCXP94286290 BCX0" data-contrast="none" data-usefontface="true" data-scheme-color="@FFAC66,8,18:60000,19:40000" xml:lang="EN-US"><span class="NormalTextRun SCXP94286290 BCX0">You hear that? It’s the sound of your tastebud’s<span> </span></span></span><span lang="EN-US" class="TextRun SCXP94286290 BCX0" data-contrast="none" data-usefontface="true" data-scheme-color="@FFAC66,8,18:60000,19:40000" xml:lang="EN-US"><span class="NormalTextRun SCXP94286290 BCX0">dreams coming true. Smooth vanilla joins zesty<span> </span></span></span><span lang="EN-US" class="TextRun SCXP94286290 BCX0" data-contrast="none" data-usefontface="true" data-scheme-color="@FFAC66,8,18:60000,19:40000" xml:lang="EN-US"><span class="NormalTextRun SCXP94286290 BCX0">orange for a flavor that’s nostalgic and totally<span> </span></span></span><span lang="EN-US" class="TextRun SCXP94286290 BCX0" data-contrast="none" data-usefontface="true" data-scheme-color="@FFAC66,8,18:60000,19:40000" xml:lang="EN-US"><span class="NormalTextRun SCXP94286290 BCX0">iconic.</span></span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>#fruity</s:tag>
+    <s:tag>amzn</s:tag>
+    <s:variant>
+      <id>https://drinkpoppi.com/products/9089545011490</id>
+      <title>12 Pack</title>
+      <s:price currency="USD">23.97</s:price>
+      <s:sku>B0CZY4H7K5</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://drinkpoppi.com/products/9224126988578</id>
+    <published>2024-05-17T11:42:57-05:00</published>
+    <updated>2024-05-17T11:42:57-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://drinkpoppi.com/products/trend-setters"/>
+    <title>Trend Setters</title>
+    <s:type>variety pack</s:type>
+    <s:vendor>poppi</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/2239/9731/files/VPRENDERS_TRENDSETTER1.png?v=1740776052"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>poppi<br>
+        <strong>Type: </strong>variety pack<br>
+        <strong>Price: </strong>
+            29.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><meta charset="utf-8"><span>The It flavors of the moment? Yeah, we got ‘em. Grab this pack to get the tastes you’ve seen trending and never miss a beat. ;)</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>amzn</s:tag>
+    <s:variant>
+      <id>https://drinkpoppi.com/products/9224126988578</id>
+      <title>12 Pack</title>
+      <s:price currency="USD">29.99</s:price>
+      <s:sku>B0CZY3XG8H</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://drinkpoppi.com/products/9224156414242</id>
+    <published>2024-05-17T11:39:38-05:00</published>
+    <updated>2024-05-17T11:39:38-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://drinkpoppi.com/products/party-starters"/>
+    <title>Party Starters</title>
+    <s:type>variety pack</s:type>
+    <s:vendor>poppi</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/2239/9731/files/VPRENDERS_PARTYSTARTERS1.png?v=1740775984"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>poppi<br>
+        <strong>Type: </strong>variety pack<br>
+        <strong>Price: </strong>
+            29.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-pm-slice="1 1 []">Now, the party don’t start ‘til these flavors walk in... From fruity to classic, this mix is sure to turn your soirée into a full-blown bash. </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>amzn</s:tag>
+    <s:variant>
+      <id>https://drinkpoppi.com/products/9224156414242</id>
+      <title>12 Pack</title>
+      <s:price currency="USD">29.99</s:price>
+      <s:sku>B0CZY3JDCY</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://drinkpoppi.com/products/8992560873762</id>
+    <published>2024-04-09T09:20:01-05:00</published>
+    <updated>2024-04-09T09:20:01-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://drinkpoppi.com/products/lemon-lime"/>
+    <title>Lemon Lime</title>
+    <s:type>single flavor</s:type>
+    <s:vendor>Zero Poppi</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/2239/9731/files/LemonLimeFront_Condensation.png?v=1740696450"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Zero Poppi<br>
+        <strong>Type: </strong>single flavor<br>
+        <strong>Price: </strong>
+            24.54
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Get some citrus, spice, and everything nice with a flavor so refreshing, it just picked up your tab.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>amzn</s:tag>
+    <s:variant>
+      <id>https://drinkpoppi.com/products/8992560873762</id>
+      <title>12 Pack</title>
+      <s:price currency="USD">24.54</s:price>
+      <s:sku>B0CQ8TQGR6</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://drinkpoppi.com/products/8456817475874</id>
+    <published>2023-11-06T13:19:20-06:00</published>
+    <updated>2023-11-06T13:19:20-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://drinkpoppi.com/products/short-list"/>
+    <title>Short List</title>
+    <s:type>variety pack</s:type>
+    <s:vendor>poppi</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/2239/9731/files/VPRENDERS_SHORTLIST1.png?v=1740776430"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>poppi<br>
+        <strong>Type: </strong>variety pack<br>
+        <strong>Price: </strong>
+            29.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>We’ll keep this short: These are all the flavors you need to get your fruity fix. They’re our top-selling fruit flavors for a reason!</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>amzn</s:tag>
+    <s:variant>
+      <id>https://drinkpoppi.com/products/8456817475874</id>
+      <title>12 Pack</title>
+      <s:price currency="USD">29.99</s:price>
+      <s:sku>B084RR2DQX</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://drinkpoppi.com/products/8456808497442</id>
+    <published>2023-08-10T13:46:07-05:00</published>
+    <updated>2023-08-10T13:46:07-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://drinkpoppi.com/products/functional-favorites"/>
+    <title>Fun Favorites</title>
+    <s:type>variety pack</s:type>
+    <s:vendor>poppi</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/2239/9731/files/VPRENDERS_FUNFAVES1.png?v=1740777603"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>poppi<br>
+        <strong>Type: </strong>variety pack<br>
+        <strong>Price: </strong>
+            28.98
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Can’t decide on a flavor? We get it. This variety pack of refreshing and fruity faves means you never have to choose.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>amzn</s:tag>
+    <s:variant>
+      <id>https://drinkpoppi.com/products/8456808497442</id>
+      <title>12 Pack</title>
+      <s:price currency="USD">28.98</s:price>
+      <s:sku>B094LFK6DF</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://drinkpoppi.com/products/8456816525602</id>
+    <published>2023-08-10T13:45:47-05:00</published>
+    <updated>2023-08-10T13:45:47-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://drinkpoppi.com/products/classics"/>
+    <title>Classics</title>
+    <s:type>variety pack</s:type>
+    <s:vendor>poppi</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/2239/9731/files/VP_RENDERS_CLASSICS_1.png?v=1753481841"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>poppi<br>
+        <strong>Type: </strong>variety pack<br>
+        <strong>Price: </strong>
+            29.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>When you’re craving that classic soda taste, look no further than this variety pack. All the iconic flavor, no bad vibes.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>amzn</s:tag>
+    <s:variant>
+      <id>https://drinkpoppi.com/products/8456816525602</id>
+      <title>12 Pack</title>
+      <s:price currency="USD">29.99</s:price>
+      <s:sku>B09B8CCPCZ</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://drinkpoppi.com/products/8446684823842</id>
+    <published>2023-08-03T14:07:51-05:00</published>
+    <updated>2023-08-03T14:07:51-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://drinkpoppi.com/products/raspberry-rose"/>
+    <title>Raspberry Rose</title>
+    <s:type>single flavor</s:type>
+    <s:vendor>Zero Poppi</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/2239/9731/files/RaspberryRoseFront_Condensation.png?v=1740696223"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Zero Poppi<br>
+        <strong>Type: </strong>single flavor<br>
+        <strong>Price: </strong>
+            23.97
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Put your camera in 0.5x, because this refreshing, oh-so-juicy, and lightly floral flavor belongs in your next photo dump.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>amzn</s:tag>
+    <s:variant>
+      <id>https://drinkpoppi.com/products/8446684823842</id>
+      <title>12 Pack</title>
+      <s:price currency="USD">23.97</s:price>
+      <s:sku>B084KV65KJ</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://drinkpoppi.com/products/8446684660002</id>
+    <published>2023-08-03T14:07:49-05:00</published>
+    <updated>2023-08-03T14:07:49-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://drinkpoppi.com/products/strawberry-lemon"/>
+    <title>Strawberry Lemon</title>
+    <s:type>single flavor</s:type>
+    <s:vendor>Zero Poppi</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/2239/9731/files/StrawberryLemonFront_Condensation.png?v=1740695913"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Zero Poppi<br>
+        <strong>Type: </strong>single flavor<br>
+        <strong>Price: </strong>
+            24.54
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">A super fresh n’ tasty blend of ripe strawberry and crisp lemon that’s so bold, it just asked for your number.</td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>amzn</s:tag>
+    <s:variant>
+      <id>https://drinkpoppi.com/products/8446684660002</id>
+      <title>12 Pack</title>
+      <s:price currency="USD">24.54</s:price>
+      <s:sku>B084L3Z6LY</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://drinkpoppi.com/products/8446684496162</id>
+    <published>2023-08-03T14:07:46-05:00</published>
+    <updated>2023-08-03T14:07:46-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://drinkpoppi.com/products/cherry-limeade"/>
+    <title>Cherry Limeade</title>
+    <s:type>single flavor</s:type>
+    <s:vendor>Zero Poppi</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/2239/9731/files/CherryLimeadeFront_Condensation.png?v=1740695619"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Zero Poppi<br>
+        <strong>Type: </strong>single flavor<br>
+        <strong>Price: </strong>
+            23.97
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Sweet, but with an edge. Are we describing you or this juicy flavor? That’s one secret we’ll never tell, xoxo.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>#fruity</s:tag>
+    <s:tag>amzn</s:tag>
+    <s:variant>
+      <id>https://drinkpoppi.com/products/8446684496162</id>
+      <title>12 Pack</title>
+      <s:price currency="USD">23.97</s:price>
+      <s:sku>B0B6GWKTZD</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://drinkpoppi.com/products/8446684365090</id>
+    <published>2023-08-03T14:07:44-05:00</published>
+    <updated>2023-08-03T14:07:44-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://drinkpoppi.com/products/orange"/>
+    <title>Orange</title>
+    <s:type>single flavor</s:type>
+    <s:vendor>Zero Poppi</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/2239/9731/files/OrangeFront_Condensation.png?v=1740695336"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Zero Poppi<br>
+        <strong>Type: </strong>single flavor<br>
+        <strong>Price: </strong>
+            23.97
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Fresh from top to bottom, this orange soda is, dare we say, crush-worthy.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>amzn</s:tag>
+    <s:variant>
+      <id>https://drinkpoppi.com/products/8446684365090</id>
+      <title>12 Pack</title>
+      <s:price currency="USD">23.97</s:price>
+      <s:sku>B084KSS69G</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://drinkpoppi.com/products/8446684234018</id>
+    <published>2023-08-03T14:07:41-05:00</published>
+    <updated>2023-08-03T14:07:41-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://drinkpoppi.com/products/ginger-lime"/>
+    <title>Ginger Lime</title>
+    <s:type>single flavor</s:type>
+    <s:vendor>Zero Poppi</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/2239/9731/files/GingerLimeFront_Condensation.png?v=1740695081"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Zero Poppi<br>
+        <strong>Type: </strong>single flavor<br>
+        <strong>Price: </strong>
+            29.88
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Get some citrus, spice, and everything nice with a flavor so refreshing, it just picked up your tab.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>amzn</s:tag>
+    <s:variant>
+      <id>https://drinkpoppi.com/products/8446684234018</id>
+      <title>12 Pack</title>
+      <s:price currency="USD">29.88</s:price>
+      <s:sku>B084KXX75P</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://drinkpoppi.com/products/8446684004642</id>
+    <published>2023-08-03T14:07:39-05:00</published>
+    <updated>2023-08-03T14:07:39-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://drinkpoppi.com/products/watermelon"/>
+    <title>Watermelon</title>
+    <s:type>single flavor</s:type>
+    <s:vendor>Zero Poppi</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/2239/9731/files/WatermelonFront_Condensation.png?v=1740694745"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Zero Poppi<br>
+        <strong>Type: </strong>single flavor<br>
+        <strong>Price: </strong>
+            29.88
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Fresh, juicy, and a little sweet, you’ll probably be checking the can for seeds.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>amzn</s:tag>
+    <s:variant>
+      <id>https://drinkpoppi.com/products/8446684004642</id>
+      <title>12 Pack</title>
+      <s:price currency="USD">29.88</s:price>
+      <s:sku>B08DRB67KB</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://drinkpoppi.com/products/8446683808034</id>
+    <published>2023-08-03T14:07:36-05:00</published>
+    <updated>2023-08-03T14:07:36-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://drinkpoppi.com/products/grape"/>
+    <title>Grape</title>
+    <s:type>single flavor</s:type>
+    <s:vendor>Zero Poppi</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/2239/9731/files/GrapeFront_Condensation.png?v=1740694460"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Zero Poppi<br>
+        <strong>Type: </strong>single flavor<br>
+        <strong>Price: </strong>
+            23.97
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Bold, dynamic, and better than any grape soda from your past, this flavor’s so juicy, it belongs on reality TV.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>amzn</s:tag>
+    <s:variant>
+      <id>https://drinkpoppi.com/products/8446683808034</id>
+      <title>12 Pack</title>
+      <s:price currency="USD">23.97</s:price>
+      <s:sku>B0BWSMRPHM</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://drinkpoppi.com/products/8446683578658</id>
+    <published>2023-08-03T14:07:29-05:00</published>
+    <updated>2023-08-03T14:07:29-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://drinkpoppi.com/products/doc-pop"/>
+    <title>Doc Pop</title>
+    <s:type>single flavor</s:type>
+    <s:vendor>Zero Poppi</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/2239/9731/files/DocPopFront_Condensation.png?v=1740693855"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Zero Poppi<br>
+        <strong>Type: </strong>single flavor<br>
+        <strong>Price: </strong>
+            23.97
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The iconic flavor the doctor’s famous for, without all the typical soda BS.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>amzn</s:tag>
+    <s:variant>
+      <id>https://drinkpoppi.com/products/8446683578658</id>
+      <title>12 Pack</title>
+      <s:price currency="USD">23.97</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>
